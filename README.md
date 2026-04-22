@@ -39,10 +39,13 @@ git clone https://github.com/<your-username>/steelguard.git
 cd steelguard
 
 2. Install dependancies
+```bash
 flutter pub get
 
 3. Run the app (Android or iOS)
+```bash
 flutter run
+```
 
 📱 Running the App on a Physical Device
 This guide explains how any user can run the SteelGuard app on their own phone — Android or iOS.
@@ -56,8 +59,10 @@ Settings → Developer Options → USB Debugging
 3. Connect your phone
 Use a USB cable.
 4. Run the app
+```bash
 flutter devices
 flutter run
+```
 The app will install and launch automatically.
 
 
@@ -66,8 +71,9 @@ Apple allows installing apps on your own iPhone for free, with a 7‑day limit (
 This method installs a real app icon on your home screen.
 ---
 1. Open the iOS project in Xcode
+```bash
 open ios/Runner.xcworkspace
-
+```
 ---
 2. Connect your iPhone with a cable (first time only)
 • Unlock your iPhone
@@ -81,7 +87,9 @@ In Xcode:
 Open Window → Devices and Simulators
 Select your iPhone
 Check:
+```bash
 [✓] Connect via network
+```
 
 Wait until a Wi‑Fi icon appears next to your device name
 (not a globe icon)
@@ -90,7 +98,9 @@ You can now unplug the cable.
 ---
 4. Select your iPhone as the run target
 At the top of Xcode, choose:
+```bash
 <Your iPhone Name> (Wi‑Fi)
+```
 
 ---
 5. Press RUN (▶️)
@@ -107,7 +117,9 @@ This applies to all personal iOS development.
 ---
 🧪 Running in Release Mode
 For better performance:
+```bash
 flutter run --release
+```
 
 Or in Xcode:
 • Product → Scheme → Release
@@ -126,6 +138,7 @@ Wireless debugging not working?
 • Restart Xcode if needed
 ---
 📁 Project Structure
+```
 lib/
  ├── main.dart
  ├── app.dart
@@ -138,6 +151,7 @@ lib/
  ├── widgets/
  ├── theme/
  └── utils/
+ ```
 
 ---
 🧱 Architecture
