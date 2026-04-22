@@ -37,10 +37,12 @@ A modern, industrial‑themed safety management app built with **Flutter**, feat
 ```bash
 git clone https://github.com/<your-username>/steelguard.git
 cd steelguard
+```
 
 2. Install dependancies
 ```bash
 flutter pub get
+```
 
 3. Run the app (Android or iOS)
 ```bash
